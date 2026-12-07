@@ -11,6 +11,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Absorbed Dependabot PRs #25 (`hono` 4.13.13 → 4.13.21) and #26 (`@hono/node-server` 2.1.4 → 2.1.11) via the above fix; both PRs will auto-close.
 - Bumped `@types/node` 26.6.6 → 26.6.11 and `vitest` 5.1.1 → 5.1.2 (patch, within existing ranges) as part of routine dependency maintenance.
 - `undici` still has a major version available (7.30.2 → 8.13.1, tracked by Dependabot PR #24); left alone as out of scope for a patch release.
+- Fixed a critical transitive advisory via `npm audit fix`: `cross-spawn` bumped to a patched version, resolving GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f. `npm audit` is clean (0 vulnerabilities).
+- Bumped `undici` 7.30.2 → 7.30.5 (patch, within existing `^7.30.2` range) as part of routine dependency maintenance. `undici`'s major bump to 8.14.0 (Dependabot PR #24) is left for a human — out of scope for a patch release. GitHub Actions pins already current.
 
 ## [0.4.1] - 2026-11-23
 
